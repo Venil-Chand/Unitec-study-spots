@@ -1,30 +1,22 @@
 # Unitec Study Spots
 
-An independent student guide to study spaces at Unitec’s Mt Albert and Waitākere campuses. Search for a space or filter by campus and study type. Listings link to Unitec’s floor plans, directions, opening hours, and booking guidance.
+Unitec Study Spots is an independent student project that helps students
+find places to study at Unitec’s Mt Albert and Waitākere campuses.
 
-## Open the site locally
+## Features
 
-Extract the ZIP and double-click `index.html` to open it in your browser. The website uses HTML, CSS, and JavaScript in one file. It runs without installing dependencies.
+- Search for a study space by name, building, or facilities.
+- Filter by campus and study type.
+- Find quiet areas, bookable group rooms, and spaces with computers.
+- Follow links to Unitec’s campus maps, opening hours, and booking guides.
 
-## Upload to GitHub
+## Run locally
 
-1. Create a repository called `unitec-study-spots` on GitHub.
-2. Open the repository and choose **Add file > Upload files**. If the repository is empty, use the **uploading an existing file** link on its setup page.
-3. Drag the extracted `index.html` and `README.md` into GitHub and commit the changes. Place both files at the repository root.
+Download or clone this repository, then open `index.html` in your browser.
+The site uses HTML, CSS, and JavaScript and requires no installation.
 
-## Publish with GitHub Pages
+## Outdoor study spots
 
-1. Open the repository’s **Settings > Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then click **Save**.
-4. Once deployment completes, open the website link on the **Pages** settings screen.
-
-[GitHub Docs on configuring a Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-## Add a study spot
-
-Open `index.html` in VS Code and find `const spots = [`. Each entry contains a name, campus, location, study types, description, source URL, and link label. Optional fields mark a room as bookable and add photo details.
-
-The Outdoor filter is ready for verified benches and tables outside classrooms. Record the campus, building number, and a nearby classroom or entrance. If you have a photo of the seating, save it in a `photos/` folder and use a relative path such as `photos/building-180-table.webp`. The photo fields are `file`, `alt`, `credit`, and `url`.
-
-After editing, reload the page and check the listing, filters, and links before committing.
+We’re collecting locations of benches and tables outside classrooms.
+If you know a spot, include the campus, building number, and nearest
+classroom or entrance. A photo of the seating would also help.
