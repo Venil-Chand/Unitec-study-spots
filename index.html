@@ -98,6 +98,8 @@ document.querySelector('#reset').addEventListener('click', () => {
   search.focus();
 });
 render();
+// After Back, the browser puts the chosen filters back later than the first render
+window.addEventListener('pageshow', render);
 </script>
 </body>
 </html>
